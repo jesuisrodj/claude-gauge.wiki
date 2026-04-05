@@ -32,27 +32,26 @@ Forfait : Max (5x)
 
 ---
 
-## Installation en 3 etapes
+## Installation
 
-### 1. Telecharger le projet
+Ouvrez le **Terminal** (Spotlight > "Terminal") et collez cette commande :
 
-Rendez-vous sur la page du depot : [github.com/jesuisrodj/claude-gauge](https://github.com/jesuisrodj/claude-gauge)
+```bash
+curl -sL https://raw.githubusercontent.com/jesuisrodj/claude-gauge/main/install.sh | bash
+```
 
-Cliquez sur **Code > Download ZIP**, puis decompressez l'archive.
-
-### 2. Lancer l'installeur
-
-Double-cliquez sur le fichier `Installer Claude Gauge.command`.
-
-Si macOS bloque le fichier, faites un **clic droit > Ouvrir**.
-
-L'installeur va automatiquement :
+C'est tout. L'installeur va automatiquement :
 - Verifier que Python 3 est installe
-- Installer la dependance `rumps` (librairie pour la barre de menu)
-- Copier l'application dans `~/.claude-gauge/`
+- Installer la dependance `rumps`
+- Telecharger l'application depuis GitHub
 - Configurer le demarrage automatique au login
+- Lancer la jauge
 
-### 3. Configurer la session
+Aucun fichier a telecharger manuellement, aucun blocage Gatekeeper.
+
+---
+
+## Configuration de la session
 
 Au premier lancement, la jauge affiche `-- ` dans la barre de menu.
 
